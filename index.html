@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EcoTrade Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Economics Learning App</p>
+        <h1>EcoTrade Lab</h1>
+        <p>
+          Learn core economics ideas and test trade-offs with live simulations.
+        </p>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel learn-panel" aria-labelledby="learn-heading">
+        <h2 id="learn-heading">Economics Basics</h2>
+        <div id="lesson-grid" class="lesson-grid"></div>
+      </section>
+
+      <section class="panel sim-panel" aria-labelledby="sim-heading">
+        <h2 id="sim-heading">Trade-off Simulator</h2>
+
+        <label for="scenario" class="control-label">Choose a scenario</label>
+        <select id="scenario" class="control-input"></select>
+
+        <div id="controls" class="controls"></div>
+
+        <div class="results">
+          <h3>Estimated Outcomes</h3>
+          <div id="metrics" class="metrics"></div>
+          <p id="explanation" class="explanation"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Built locally for rapid iteration. Ready for static deployment on GitHub Pages.
+      </p>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
